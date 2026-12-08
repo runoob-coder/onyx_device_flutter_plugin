@@ -1,0 +1,32 @@
+name: onyx_device_plugin
+description: "Flutter bindings for BOOX EPD, front light, EAC, Reader and pen SDK features."
+version: 0.1.0
+homepage: https://github.com/runoob-coder/onyx_device_flutter_plugin
+repository: https://github.com/runoob-coder/onyx_device_flutter_plugin
+topics:
+  - onyx-device
+  - onyx-boox
+  - epd
+  - front-light
+  - stylus-pen
+
+environment:
+  sdk: ^3.13.5
+  flutter: '>=3.3.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  plugin_platform_interface: ^2.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.noob_coder.onyx_device_plugin
+        pluginClass: OnyxDevicePlugin
